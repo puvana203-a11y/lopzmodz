@@ -211,6 +211,21 @@ img { max-width: 100%; display: block; }
 .project:active { transform: translateY(-2px) scale(0.995); }
 .project:hover::before { transform: scaleX(1); }
 .project-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px; }
+.project-meta { display: inline-flex; align-items: center; gap: 10px; }
+.status {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.1em;
+  color: var(--cyan);
+  padding: 4px 10px; border-radius: 999px;
+  border: 1px solid rgba(0, 229, 255, 0.35);
+  background: rgba(0, 229, 255, 0.08);
+  transition: border-color 0.25s, background 0.25s;
+}
+.status::before {
+  content: ""; width: 6px; height: 6px; border-radius: 50%;
+  background: var(--cyan); box-shadow: 0 0 6px rgba(0, 229, 255, 0.9);
+}
+.project:hover .status { border-color: rgba(0, 229, 255, 0.7); background: rgba(0, 229, 255, 0.14); }
 .project-num { font-size: 0.8rem; color: var(--muted); letter-spacing: 0.1em; }
 .project-arrow { color: var(--muted); transition: color 0.25s, transform 0.25s; }
 .project:hover .project-arrow { color: var(--cyan); transform: translate(2px, -2px); }
